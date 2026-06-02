@@ -1,0 +1,10 @@
+{
+  "name": "CurriculumIA",
+  "short_name": "CurriculumIA",
+  "description": "Generador de CV, cartas de presentacion, CV ATS y perfiles LinkedIn con IA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e84ea",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
